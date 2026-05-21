@@ -1,0 +1,104 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Inquiry | Batanes Tourism</title>
+	<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+	<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous" defer></script>
+	<link rel="stylesheet" href="./styles/styles.css">
+</head>
+<body>
+	<nav class="navbar navbar-expand-lg custom-navbar">
+		<div class="container-fluid">
+		  <a class="navbar-brand" href="index.html"><b><img src="./images/batanesseal.png" class="logo">PROVINCE OF BATANES</b></a>
+		  <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown" aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
+			<span class="navbar-toggler-icon"></span>
+		  </button>
+		  <div class="collapse navbar-collapse" id="navbarNavDropdown">
+			<ul class="navbar-nav">
+			  <li class="nav-item">
+				<a class="nav-link" href="index.html">Home</a>
+			  </li>
+			  <li class="nav-item">
+				<a class="nav-link" href="gallery.html">Gallery</a>
+			  </li>
+			  <li class="nav-item">
+				<a class="nav-link" href="search.html">Search</a>
+			  </li>
+			  <li class="nav-item">
+				<a class="nav-link" href="festival.html">Festival</a>
+			  </li>
+			  <li class="nav-item">
+				<a class="nav-link active" aria-current="page" href="inquiry.html">Inquiry</a>
+			  </li>
+			</ul>
+		  </div>
+		</div>
+	  </nav>
+
+	<header class="inquiry-page-hero">
+		<div class="container text-center">
+			<h1>Plan Your Batanes Trip</h1>
+			<p>Send your travel details and preferred destination for a simple tour inquiry.</p>
+		</div>
+	</header>
+
+	<section class="inquiry-section">
+		<div class="container">
+			<div class="section-heading">
+				<h2>Inquiry Form</h2>
+				<p>Send your travel details and preferred destination for a simple Batanes tour inquiry.</p>
+			</div>
+
+			<form class="inquiry-form" id="inquiryForm" novalidate>
+				<div class="row g-3">
+					<div class="col-12 col-md-6">
+						<label for="fullName" class="form-label">Full Name</label>
+						<input type="text" class="form-control" id="fullName" name="fullName" required>
+					</div>
+					<div class="col-12 col-md-6">
+						<label for="email" class="form-label">Email Address</label>
+						<input type="email" class="form-control" id="email" name="email" required>
+					</div>
+					<div class="col-12 col-md-6">
+						<label for="contactNumber" class="form-label">Contact Number</label>
+						<input type="tel" class="form-control" id="contactNumber" name="contactNumber" required>
+					</div>
+					<div class="col-12 col-md-6">
+						<label for="selectedDestination" class="form-label">Selected Destination</label>
+						<select class="form-select" id="selectedDestination" name="selectedDestination" required>
+							<option value="">Choose a destination</option>
+						</select>
+					</div>
+					<div class="col-12 col-md-6">
+						<label for="travelDate" class="form-label">Travel Date</label>
+						<input type="date" class="form-control" id="travelDate" name="travelDate" required>
+					</div>
+					<div class="col-12 col-md-6">
+						<label for="visitors" class="form-label">Number of Visitors</label>
+						<input type="number" class="form-control" id="visitors" name="visitors" min="1" required>
+					</div>
+					<div class="col-12">
+						<label for="message" class="form-label">Message</label>
+						<textarea class="form-control" id="message" name="message" rows="5" required></textarea>
+					</div>
+					<div class="col-12">
+						<p class="form-success-message" id="formSuccessMessage"></p>
+						<button type="submit" class="details-btn">Submit Inquiry</button>
+					</div>
+				</div>
+			</form>
+		</div>
+	</section>
+
+	<footer class="footer-box">
+		<div class="footer-content">
+			<p>&copy; 2026 Batanes Tourism Guide | <span>Salvatierra, Juleian C.</span></p>
+			<small>Discover the North</small>
+		</div>
+	</footer>
+
+	<script src="./main.js"></script>
+</body>
+</html>
